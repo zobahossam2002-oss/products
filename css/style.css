@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+/* start header home section*/
+
+.header-home{
+    background-image: url(../img/download.jpg);
+    height: 600px;
+    background-size: cover;
+}
+.header-home h2{
+    width:80%;
+    background-color: #58a28a;
+    color: #fff;
+    padding:40px;
+    border-radius: 15px;
+    padding-left: 40px;
+    margin-top: 220px;
+    font-size: 39px;
+    letter-spacing: 1px;
+    line-height: 1,5;
+}
+@media screen and (max-width:767px){
+    .header-home{
+        background-position: center;
+    }
+    .header-home h2{
+        font-size: 25px;
+    }
+}
+/* end header home section*/
+
+/*srart school home section*/
+
+.school-home h2{
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+.school-home hr{
+    margin: auto;
+    width: 200px;
+    height: 5px;
+    background-color: #e98317;
+    border: none;
+    margin-bottom: 10px;
+}
+.school-home h4{
+    color: #4ea2ab;
+    font-size: 30px;
+    letter-spacing: 1px;
+}
+.school-home p{
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+@media (min-width:768px) and (max-width:991px){
+    .school-home img{
+        margin-top: 90px;
+    }
+
+}
+
+/*end school home section*/
+
+/* start touch home section*/
+
+.touch-home{
+    background: url(../img/Path\ 62.png) ,url(../img/i-love-my-job-so-much_329181-2178.png);
+    height: 750px;
+    background-size: cover;
+    margin-top: 50px;
+}
+.touch-home-contant{
+    height: 400px;
+}
+.touch-home-contant h3{
+    font-size: 20px;
+    color: #4ea2ab;
+    margin-top: 30px;
+}
+@media only screen and (max-width:991px){
+    .touch-home{
+        height: fit-content;
+        margin-bottom: 30px;
+    }
+    .touch-home h4{
+        margin-top: 65px !important;
+    }
+}
+/* end touch home section*/
+
+/* start footer home section*/
+
+.foot-home{
+    background-color: #0f7b65;
+    border-radius: 150px 150px 0px 0px;
+    padding-top: 50px;
+    color: #fff;
+
+}
+.foot-home a{
+    text-decoration: none;
+    color: #fff;
+    display: block;
+}
+.foot-home h5{
+    color: #e98317;
+}
+/* end footer home section*/

@@ -1,0 +1,85 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+/* start header home page*/
+.header-home{
+    background: linear-gradient(rgba(78, 131, 106, 0.644), rgba(86, 142, 115, 0.655)), url(../img/glass.jpg);
+    height: 700px;
+    background-size: cover;
+}
+.header-home p{
+    margin-top: 200px;
+    margin-bottom: 30px;
+}
+.header-home input,.header-home button{
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+.header-home input{
+    position: relative;
+    width: 50%;
+    height: 45px;
+    border-radius: 35px;
+    border: none;
+    padding: 10px;
+}
+.header-home button{
+    position: absolute;
+    left: 63%;
+    border: none;
+    background-color: rgb(7 77 76);
+    color: #fff;
+    border-radius: 20px;
+    padding: 5px 10px;
+    top: 5px;
+}
+@media  only screen and ( max-width:992px){
+    .header-home button{
+        left: 55%;
+    }
+} 
+@media (min-width:300px) and (max-width:575px) {
+    .header-home input{
+        width: 80%;
+    }
+}
+
+/* end header home page*/
+/*start health home section*/
+
+.health-home{
+    background-color: rgb(142 182 217);
+    height: 500px;
+}
+.health-home .photo{
+    height: 330px;
+}
+@media only screen and (max-width:768px){
+    .health-home{
+        height: fit-content;
+    }
+    .health-home .photo{
+        margin-bottom: 10px;
+    }
+}
+/*end health home section*/
+
+/*start footer home section*/
+
+.foot-home{
+    background-color: #0f7b65;
+    border-radius: 150px 150px 0px 0px;
+    padding-top: 50px;
+    color: #fff;
+
+}
+.foot-home a{
+    text-decoration: none;
+    color: #fff;
+    display: block;
+}
+.foot-home h5{
+    color: #e98317;
+}
+/* end footer home section*/
